@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satılık Dağ Bisikleti - DNZ Ticaret</title>
+    <link rel="stylesheet" href="bisiklet.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-ic">
+            <a href="index.html" class="logo">DNZ Ticaret</a>
+            <nav>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="index.html">İlanlar</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+            </nav>
+            <a href="#" class="btn-ilan-ver">+ Ücretsiz İlan Ver</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Ana Sayfa</a> > <a href="#">Spor & Outdoor</a> > <a href="#">Bisiklet</a> > Satılık Dağ Bisikleti
+        </div>
+
+        <div class="detay-grid">
+            <div class="sol-kisim">
+                <div class="kart resim-karti">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1hmNNqSzZ5Q51oUdbWHxlan8uDXMTX1MMxjeIWtXGgQ&s=10" alt="Satılık Dağ Bisikleti" class="urun-resmi">
+                </div>
+
+                <div class="kart">
+                    <h2>İlan Açıklaması</h2>
+                    <p>Bakımları yeni yapıldı, kullanıma hazır durumdadır. Kadroda çatlak veya kaynak yoktur, vites ve fren ayarları sorunsuzdur.</p>
+                    <ul>
+                        <li>Ön amortisör bakımı yeni tamamlandı.</li>
+                        <li>Lastik dişleri iyi durumda, patlak veya yama yok.</li>
+                        <li>Hidrolik disk fren balataları yeni değişti.</li>
+                        <li>Tekirdağ içi elden teslim edilir.</li>
+                        <li>Takas tekliflerine kapalıdır.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="sag-kisim">
+                <div class="kart">
+                    <h1 class="ilan-baslik">Satılık Dağ Bisikleti</h1>
+                    <p class="fiyat">20.000 TL</p>
+                    <p class="konum">Tekirdağ • Dün</p>
+
+                    <table class="bilgi-tablosu">
+                        <tr>
+                            <th>İlan No</th>
+                            <td>10483112</td>
+                        </tr>
+                        <tr>
+                            <th>İlan Tarihi</th>
+                            <td>Dün</td>
+                        </tr>
+                        <tr>
+                            <th>Kategori</th>
+                            <td>Dağ Bisikleti</td>
+                        </tr>
+                        <tr>
+                            <th>Durumu</th>
+                            <td>İkinci El (Bakımlı)</td>
+                        </tr>
+                        <tr>
+                            <th>Kadro Boyu</th>
+                            <td>M / 29 Jant</td>
+                        </tr>
+                        <tr>
+                            <th>Renk</th>
+                            <td>Siyah</td>
+                        </tr>
+                        <tr>
+                            <th>Vites</th>
+                            <td>21 Vites</td>
+                        </tr>
+                        <tr>
+                            <th>Takas</th>
+                            <td>Hayır</td>
+                        </tr>
+                    </table>
+
+                    <button class="btn-mavi" onclick="numaraGoster()" id="telBtn">Telefonu Göster</button>
+                    <button class="btn-beyaz" onclick="mesajGonder()">Satıcıya Mesaj Gönder</button>
+                </div>
+
+                <div class="kart">
+                    <h3>Satıcı Bilgileri</h3>
+                    <p class="satici-adi">Deniz Toksoy</p>
+                    <p class="satici-detay">Üyelik Tarihi: 2023 • Antalya</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 DNZ Ticaret. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script>
+        function numaraGoster() {
+            var btn = document.getElementById("telBtn");
+            if (btn.innerHTML === "Telefonu Göster") {
+                btn.innerHTML = "0 (123) 123 00 00";
+            } else {
+                btn.innerHTML = "Telefonu Göster";
+            }
+        }
+
+        function mesajGonder() {
+            alert("Mesajınız satıcıya iletilmek üzere hazırlandı.");
+        }
+    </script>
+
+</body>
+</html>

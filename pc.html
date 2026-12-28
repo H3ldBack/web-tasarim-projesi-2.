@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masaüstü Oyuncu Bilgisayarı - DNZ Ticaret</title>
+    <link rel="stylesheet" href="pc.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-ic">
+            <a href="index.html" class="logo">DNZ Ticaret</a>
+            <nav>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="index.html">İlanlar</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+            </nav>
+            <a href="#" class="btn-ilan-ver">+ Ücretsiz İlan Ver</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Ana Sayfa</a> > <a href="#">Elektronik</a> > <a href="#">Masaüstü Bilgisayar</a> > Masaüstü Oyuncu Bilgisayarı
+        </div>
+
+        <div class="detay-grid">
+            <div class="sol-kisim">
+                <div class="kart resim-karti">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHL06DJZUITEc2iKq-4UXWl5JeoWSvUKunEZpQjWh2KA&s=10" alt="Masaüstü Oyuncu Bilgisayarı" class="urun-resmi">
+                </div>
+
+                <div class="kart">
+                    <h2>İlan Açıklaması</h2>
+                    <p>Günlük kullanım ve oyun için uygundur. Kasa içi kablo düzeni temizdir, sıcaklık değerleri yük altında gayet stabildir.</p>
+                    <ul>
+                        <li>Sıvı soğutmalı işlemci bloğu ve RGB fan kurulumu mevcuttur.</li>
+                        <li>Yüksek çözünürlükte rekabetçi ve hikâyeli oyunlarda akıcı performans verir.</li>
+                        <li>Tüm fan ve aydınlatma kontrolü sorunsuz çalışmaktadır.</li>
+                        <li>Antalya içi elden teslim edilir, test ederek alabilirsiniz.</li>
+                        <li>Parça satışı yoktur.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="sag-kisim">
+                <div class="kart">
+                    <h1 class="ilan-baslik">Masaüstü Oyuncu Bilgisayarı</h1>
+                    <p class="fiyat">259.500 TL</p>
+                    <p class="konum">Antalya • 5 dakika önce</p>
+
+                    <table class="bilgi-tablosu">
+                        <tr>
+                            <th>İlan No</th>
+                            <td>10483590</td>
+                        </tr>
+                        <tr>
+                            <th>İlan Tarihi</th>
+                            <td>Bugün</td>
+                        </tr>
+                        <tr>
+                            <th>Kategori</th>
+                            <td>Masaüstü Bilgisayar</td>
+                        </tr>
+                        <tr>
+                            <th>Durumu</th>
+                            <td>İkinci El (Temiz)</td>
+                        </tr>
+                        <tr>
+                            <th>Kasa</th>
+                            <td>Cam Panel / Siyah</td>
+                        </tr>
+                        <tr>
+                            <th>Soğutma</th>
+                            <td>Sıvı Soğutma + RGB</td>
+                        </tr>
+                        <tr>
+                            <th>Depolama</th>
+                            <td>2 TB NVMe SSD</td>
+                        </tr>
+                        <tr>
+                            <th>Takas</th>
+                            <td>Hayır</td>
+                        </tr>
+                    </table>
+
+                    <button class="btn-mavi" onclick="numaraGoster()" id="telBtn">Telefonu Göster</button>
+                    <button class="btn-beyaz" onclick="mesajGonder()">Satıcıya Mesaj Gönder</button>
+                </div>
+
+                <div class="kart">
+                    <h3>Satıcı Bilgileri</h3>
+                    <p class="satici-adi">Deniz Toksoy</p>
+                    <p class="satici-detay">Üyelik Tarihi: 2023 • Antalya</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 DNZ Ticaret. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script>
+        function numaraGoster() {
+            var btn = document.getElementById("telBtn");
+            if (btn.innerHTML === "Telefonu Göster") {
+                btn.innerHTML = "0 (123) 123 00 00";
+            } else {
+                btn.innerHTML = "Telefonu Göster";
+            }
+        }
+
+        function mesajGonder() {
+            alert("Mesajınız satıcıya iletilmek üzere hazırlandı.");
+        }
+    </script>
+
+</body>
+</html>

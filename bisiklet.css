@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.header-ic {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2e5a88;
+    text-decoration: none;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #2e5a88;
+}
+
+.btn-ilan-ver {
+    background-color: #2e5a88;
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-ilan-ver:hover {
+    background-color: #23466b;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.breadcrumb a {
+    color: #2e5a88;
+    text-decoration: none;
+}
+
+.detay-grid {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.sol-kisim {
+    flex: 2;
+}
+
+.sag-kisim {
+    flex: 1;
+}
+
+.kart {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.resim-karti {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 380px;
+}
+
+.urun-resmi {
+    max-width: 100%;
+    max-height: 340px;
+    width: auto;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.sol-kisim p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.sol-kisim ul {
+    padding-left: 20px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.ilan-baslik {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.fiyat {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2e5a88;
+    margin-bottom: 6px;
+}
+
+.konum {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.bilgi-tablosu {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.bilgi-tablosu th,
+.bilgi-tablosu td {
+    padding: 8px 4px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.bilgi-tablosu th {
+    color: #666;
+    font-weight: normal;
+    width: 45%;
+}
+
+.bilgi-tablosu td {
+    font-weight: bold;
+    text-align: right;
+}
+
+.btn-mavi {
+    width: 100%;
+    background-color: #2e5a88;
+    color: #fff;
+    border: none;
+    padding: 11px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.btn-mavi:hover {
+    background-color: #23466b;
+}
+
+.btn-beyaz {
+    width: 100%;
+    background-color: #fff;
+    color: #2e5a88;
+    border: 1px solid #2e5a88;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-beyaz:hover {
+    background-color: #eef3f8;
+}
+
+.satici-adi {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.satici-detay {
+    font-size: 13px;
+    color: #777;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 13px;
+    border-top: 1px solid #ddd;
+    background-color: #fff;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+    .detay-grid {
+        flex-direction: column;
+    }
+
+    .header-ic {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
